@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicio profesional de limpieza de incendios en Madrid. Disponibles 24/7. Limpieza post incendios rápida y efectiva. ☎️ 632 107 272">
+    <meta name="keywords" content="limpieza de incendios, limpieza post incendios, limpieza después de incendio Madrid, restauración tras incendio, limpieza humo Madrid">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Limpieza de Incendios Madrid 24/7 | Expertos en Limpieza Post Incendios">
+    <meta property="og:description" content="Servicio urgente de limpieza de incendios en Madrid. Profesionales certificados disponibles 24 horas.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://limpiezaincendiosmadrid.com.es">
+    
+    <link rel="icon" type="image/png" href="image_1.png">
+
+    <title>Limpieza de Incendios Madrid 24/7 | Limpieza Post Incendios Urgente</title>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Nano Nex - Limpieza Incendios Madrid",
+      "description": "Servicio profesional de limpieza de incendios y limpieza post incendios en Madrid",
+      "telephone": "+34632107272",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Madrid",
+        "addressCountry": "ES"
+      },
+      "areaServed": "Madrid",
+      "availableLanguage": "Spanish",
+      "priceRange": "€€",
+      "openingHours": "Mo-Su 00:00-23:59"
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+        }
+        
+        /* Header */
+        .header {
+            background: #ffffff;
+            padding: 15px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            border-bottom: 3px solid #e74c3c;
+        }
+        
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo-img {
+            height: 60px;
+            width: auto;
+        }
+        
+        .header-phone {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+        
+        .btn-header {
+            background: #e74c3c;
+            color: white;
+            padding: 14px 28px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 17px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+        }
+        
+        .btn-header:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(231, 76, 60, 0.4);
+        }
+        
+        /* Hero Section - AHORA CON FOTO DE FONDO */
+        .hero {
+            /* Usamos la foto de la furgoneta y el equipo como fondo principal */
+            background: linear-gradient(135deg, rgba(27, 58, 107, 0.90) 0%, rgba(52, 73, 94, 0.85) 100%), 
+                        url('Limpieza de Escombros 4.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 180px 20px 120px;
+            text-align: center;
+            color: white;
+            margin-top: 80px;
+        }
+        
+        .hero h1 {
+            font-size: 3.2em;
+            margin-bottom: 25px;
+            font-weight: 700;
+            line-height: 1.2;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+        }
+        
+        .hero h1 .highlight {
+            color: #ffd700;
+            font-weight: 800;
+        }
+        
+        .hero .subtitle {
+            font-size: 1.6em;
+            margin-bottom: 20px;
+            font-weight: 500;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+        }
+        
+        .hero .features-list {
+            font-size: 1.3em;
+            margin-bottom: 40px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 20px;
+            border-radius: 15px;
+            display: inline-block;
+            font-weight: 500;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+        
+        .btn-primary {
+            background: #e74c3c;
+            color: white;
+            padding: 20px 45px;
+            text-decoration: none;
+            border-radius: 35px;
+            font-weight: 700;
+            font-size: 1.3em;
+            transition: all 0.3s;
+            box-shadow: 0 6px 25px rgba(231, 76, 60, 0.4);
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .btn-primary:hover {
+            background: #c0392b;
+            transform: translateY(-4px);
+            box-shadow: 0 8px 30px rgba(231, 76, 60, 0.5);
+        }
+        
+        .btn-secondary {
+            background: white;
+            color: #1b3a6b;
+            padding: 20px 45px;
+            text-decoration: none;
+            border-radius: 35px;
+            font-weight: 700;
+            font-size: 1.3em;
+            transition: all 0.3s;
+            box-shadow: 0 6px 25px rgba(255, 255, 255, 0.4);
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .btn-secondary:hover {
+            background: #f8f9fa;
+            transform: translateY(-4px);
+            box-shadow: 0 8px 30px rgba(255, 255, 255, 0.6);
+        }
+        
+        /* Features */
+        .features {
+            padding: 90px 20px;
+            background: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.8em;
+            margin-bottom: 60px;
+            color: #1b3a6b;
+            font-weight: 700;
+        }
+        
+        .section-title .highlight {
+            color: #e74c3c;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 35px;
+        }
+        
+        .feature-card {
+            background: white;
+            padding: 45px 35px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+            border-top: 4px solid #e74c3c;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 35px rgba(231, 76, 60, 0.2);
+        }
+        
+        .feature-icon {
+            font-size: 3.5em;
+            margin-bottom: 25px;
+        }
+        
+        .feature-card h3 {
+            font-size: 1.6em;
+            margin-bottom: 18px;
+            color: #1b3a6b;
+            font-weight: 700;
+        }
+        
+        .feature-card p {
+            color: #555;
+            line-height: 1.8;
+            font-size: 1.05em;
+        }
+        
+        /* Services - REDISEÑADO PARA IMÁGENES */
+        .services {
+            padding: 90px 20px;
+            background: white;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+            margin-top: 60px;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 20px;
+            transition: all 0.3s;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+            overflow: hidden; /* Para que la imagen respete el borde redondeado */
+            border: 1px solid #eee;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        .service-card-img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            border-bottom: 4px solid #e74c3c;
+        }
+        
+        .service-content {
+            padding: 30px;
+            background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
+        }
+
+        .service-card h3 {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            color: #1b3a6b;
+            font-weight: 700;
+        }
+        
+        .service-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .service-card li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            font-size: 1.05em;
+            color: #555;
+            display: flex;
+            align-items: start;
+        }
+        
+        .service-card li:last-child {
+            border-bottom: none;
+        }
+        
+        .service-card li:before {
+            content: "✓";
+            color: #e74c3c;
+            font-weight: bold;
+            margin-right: 12px;
+            font-size: 1.2em;
+            min-width: 20px;
+        }
+        
+        /* Process */
+        .process {
+            padding: 90px 20px;
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+        }
+        
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 35px;
+            margin-top: 60px;
+        }
+        
+        .step {
+            text-align: center;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s;
+        }
+        
+        .step:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-5px);
+        }
+        
+        .step-number {
+            font-size: 3.5em;
+            font-weight: 800;
+            color: #ffd700;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .step h3 {
+            font-size: 1.7em;
+            margin-bottom: 18px;
+            font-weight: 700;
+        }
+        
+        .step p {
+            font-size: 1.1em;
+            line-height: 1.7;
+        }
+        
+        /* Urgency Banner */
+        .urgency {
+            background: #ffd700;
+            color: #1b3a6b;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        
+        .urgency h2 {
+            font-size: 2.8em;
+            margin-bottom: 25px;
+            font-weight: 800;
+        }
+        
+        .urgency p {
+            font-size: 1.5em;
+            margin-bottom: 35px;
+            font-weight: 500;
+            line-height: 1.6;
+        }
+        
+        .urgency .btn-primary {
+            background: #e74c3c;
+        }
+        
+        .urgency .btn-primary:hover {
+            background: #c0392b;
+        }
+        
+        /* Contact */
+        .contact {
+            padding: 90px 20px;
+            background: #1b3a6b;
+            color: white;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .contact-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 45px;
+            border-radius: 20px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s;
+        }
+        
+        .contact-card:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: rgba(255, 215, 0, 0.5);
+            transform: translateY(-5px);
+        }
+        
+        .contact-card h3 {
+            font-size: 2em;
+            margin-bottom: 25px;
+            color: #ffd700;
+            font-weight: 700;
+        }
+        
+        .contact-card p {
+            font-size: 1.2em;
+            line-height: 1.8;
+        }
+        
+        .contact-card a {
+            color: #ffd700;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.3em;
+        }
+        
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+        
+        /* WhatsApp Floating Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25d366;
+            color: white;
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 35px;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.6);
+            cursor: pointer;
+            transition: all 0.3s;
+            z-index: 999;
+            text-decoration: none;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.15);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.8);
+        }
+        
+        /* Footer */
+        footer {
+            background: #0d1f3a;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        footer p {
+            margin: 10px 0;
+            font-size: 1.05em;
+        }
+        
+        footer a {
+            color: #ffd700;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+        
+        .footer-legal {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9em;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2em;
+            }
+            
+            .hero .subtitle {
+                font-size: 1.3em;
+            }
+            
+            .hero .features-list {
+                font-size: 1.1em;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+            }
+            
+            .btn-primary, .btn-secondary {
+                width: 100%;
+                justify-content: center;
+                font-size: 1.15em;
+                padding: 18px 35px;
+            }
+            
+            .header-phone {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .btn-header {
+                font-size: 15px;
+                padding: 12px 22px;
+            }
+            
+            .logo-img {
+                height: 45px;
+            }
+            
+            .section-title {
+                font-size: 2em;
+            }
+            
+            .urgency h2 {
+                font-size: 2em;
+            }
+            
+            .urgency p {
+                font-size: 1.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <img src="image_1.png" alt="Nano Nex - Limpieza Incendios Madrid" class="logo-img">
+            <div class="header-phone">
+                <a href="tel:+34632107272" class="btn-header">📞 632 107 272</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Limpieza de Incendios en Madrid<br><span class="highlight">Servicio Urgente 24/7</span></h1>
+            <p class="subtitle">Expertos en Limpieza Post Incendios | Restauración Profesional</p>
+            <div class="features-list">
+                ⚡ Respuesta Inmediata | 💯 Profesionales Certificados | 🛡️ Totalmente Asegurados
+            </div>
+            <div class="hero-buttons">
+                <a href="tel:+34632107272" class="btn-primary">📞 Llamar Ahora: 632 107 272</a>
+                <a href="https://wa.me/34632107272?text=Hola,%20necesito%20un%20servicio%20urgente%20de%20limpieza%20de%20incendios" class="btn-secondary" target="_blank">💬 WhatsApp Urgente</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">¿Por Qué Elegirnos para la <span class="highlight">Limpieza de Incendios</span>?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🚨</div>
+                    <h3>Disponibles 24/7</h3>
+                    <p>Servicio de emergencia disponible las 24 horas del día, los 7 días de la semana. Atendemos tu urgencia de inmediato.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Respuesta Rápida</h3>
+                    <p>Llegamos en menos de 1 hora a cualquier punto de Madrid. El tiempo es crucial en la limpieza post incendios.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👷</div>
+                    <h3>Profesionales Expertos</h3>
+                    <p>Equipo altamente cualificado con años de experiencia en limpieza y restauración tras incendios.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔬</div>
+                    <h3>Tecnología Avanzada</h3>
+                    <p>Utilizamos equipos profesionales y productos especializados para eliminar hollín, humo y olores.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✅</div>
+                    <h3>Resultados Garantizados</h3>
+                    <p>Garantizamos la eliminación completa de residuos y olores del incendio con técnicas profesionales.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Totalmente Asegurados</h3>
+                    <p>Trabajamos con todas las compañías de seguros. Te ayudamos con la gestión de tu póliza.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios de <span class="highlight">Limpieza Integral</span></h2>
+            <div class="services-grid">
+                
+                <div class="service-card">
+                    <img src="Limpieza de Hollin.jpg" alt="Limpieza de hollín en paredes" class="service-card-img">
+                    <div class="service-content">
+                        <h3>Limpieza de Hollín y Humo</h3>
+                        <ul>
+                            <li>Eliminación de hollín de paredes</li>
+                            <li>Limpieza de techos afectados</li>
+                            <li>Tratamiento de manchas de carbón</li>
+                            <li>Recuperación de estética original</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="Limpieza de Incendios Restaurantes.jpg" alt="Limpieza de cocinas industriales y restaurantes" class="service-card-img">
+                    <div class="service-content">
+                        <h3>Limpieza de Restaurantes</h3>
+                        <ul>
+                            <li>Limpieza post incendio en cocinas</li>
+                            <li>Desengrasado industrial profundo</li>
+                            <li>Recuperación de maquinaria</li>
+                            <li>Cumplimiento de normativa sanitaria</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="Limpieza de Conductos.jpg" alt="Limpieza de conductos de aire" class="service-card-img">
+                    <div class="service-content">
+                        <h3>Limpieza de Conductos</h3>
+                        <ul>
+                            <li>Eliminación de hollín en ventilación</li>
+                            <li>Mejora de la calidad del aire</li>
+                            <li>Prevención de nuevos incendios</li>
+                            <li>Inspección y limpieza técnica</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="Desescombro.webp" alt="Retirada de escombros" class="service-card-img">
+                    <div class="service-content">
+                        <h3>Desescombro y Vaciado</h3>
+                        <ul>
+                            <li>Retirada de mobiliario quemado</li>
+                            <li>Gestión de residuos certificada</li>
+                            <li>Vaciado de pisos y locales</li>
+                            <li>Limpieza gruesa inicial</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="Desinfeccion.jpg" alt="Desinfección con ozono" class="service-card-img">
+                    <div class="service-content">
+                        <h3>Desinfección y Olores</h3>
+                        <ul>
+                            <li>Eliminación olor a humo (Ozono)</li>
+                            <li>Desinfección de superficies</li>
+                            <li>Neutralización de tóxicos</li>
+                            <li>Purificación del ambiente</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="Limpieza Residencial.jpg" alt="Limpieza fina residencial" class="service-card-img">
+                    <div class="service-content">
+                        <h3>Limpieza Residencial</h3>
+                        <ul>
+                            <li>Limpieza fina de viviendas</li>
+                            <li>Recuperación de cocinas y baños</li>
+                            <li>Limpieza de enseres y vajilla</li>
+                            <li>Entrega lista para habitar</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="process">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Nuestro Proceso de Limpieza de Incendios</h2>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Contacto Inmediato</h3>
+                    <p>Llámanos al 632 107 272 o escríbenos por WhatsApp. Atendemos tu emergencia al instante.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Evaluación Rápida</h3>
+                    <p>Nuestro equipo llega en menos de 1 hora para evaluar los daños y planificar la intervención.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Limpieza Profesional</h3>
+                    <p>Realizamos la limpieza completa con equipos especializados y productos profesionales.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Desodorización</h3>
+                    <p>Eliminamos todos los olores residuales con tratamientos de ozono y técnicas avanzadas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="urgency">
+        <div class="container">
+            <h2>🚨 ¿Has Sufrido un Incendio? Actúa Rápido</h2>
+            <p>Cada hora cuenta. Los daños por humo y hollín empeoran con el tiempo.<br><strong>Nuestro equipo está listo para ayudarte AHORA.</strong></p>
+            <a href="tel:+34632107272" class="btn-primary">📞 Llamada de Emergencia: 632 107 272</a>
+        </div>
+    </section>
+
+    <section class="contact">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Contacta con Nosotros <span class="highlight">Ahora</span></h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h3>📞 Teléfono de Urgencias</h3>
+                    <p>Disponible 24 horas</p>
+                    <p><a href="tel:+34632107272">632 107 272</a></p>
+                </div>
+                <div class="contact-card">
+                    <h3>💬 WhatsApp</h3>
+                    <p>Respuesta inmediata</p>
+                    <p><a href="https://wa.me/34632107272?text=Hola,%20necesito%20un%20servicio%20urgente%20de%20limpieza%20de%20incendios" target="_blank">Enviar Mensaje</a></p>
+                </div>
+                <div class="contact-card">
+                    <h3>📍 Cobertura</h3>
+                    <p>Toda la Comunidad de Madrid</p>
+                    <p>Servicio en menos de 1 hora</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/34632107272?text=Hola,%20necesito%20un%20servicio%20urgente%20de%20limpieza%20de%20incendios" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+        💬
+    </a>
+
+    <footer>
+        <div class="container">
+            <p><strong>Nano Nex - Limpieza de Incendios Madrid</strong></p>
+            <p>Servicio Profesional de Limpieza de Incendios y Limpieza Post Incendios en Madrid</p>
+            <p style="margin-top: 20px;">📞 Emergencias 24/7: <a href="tel:+34632107272">632 107 272</a></p>
+            
+            <div class="footer-legal">
+                <p>&copy; 2024 limpiezaincendiosmadrid.com.es</p>
+                <p>
+                    <a href="#">Aviso Legal</a> | 
+                    <a href="#">Política de Privacidad</a> | 
+                    <a href="#">Política de Cookies</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
