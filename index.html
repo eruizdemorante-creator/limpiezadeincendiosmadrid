@@ -3,24 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Servicio profesional de limpieza de incendios en Madrid. Disponibles 24/7. Limpieza post incendios rápida y efectiva. ☎️ 632 107 272">
-    <meta name="keywords" content="limpieza de incendios, limpieza post incendios, limpieza después de incendio Madrid, restauración tras incendio, limpieza humo Madrid">
+    <meta name="description" content="Nano Nex: 30 años de experiencia en limpieza de incendios. 27 delegaciones en España. Servicio 24/7. Limpieza post incendios profesional. ☎️ 632 107 272">
+    <meta name="keywords" content="limpieza de incendios, limpieza post incendios, limpieza después de incendio Madrid, restauración tras incendio, limpieza humo Madrid, Nano Nex">
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="Limpieza de Incendios Madrid 24/7 | Expertos en Limpieza Post Incendios">
-    <meta property="og:description" content="Servicio urgente de limpieza de incendios en Madrid. Profesionales certificados disponibles 24 horas.">
+    <meta property="og:title" content="Nano Nex - Limpieza de Incendios Madrid | 30 Años de Experiencia">
+    <meta property="og:description" content="Empresa líder en limpieza de incendios con 30 años de experiencia y 27 delegaciones. Servicio urgente 24/7.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://limpiezaincendiosmadrid.com.es">
     
-    <link rel="icon" type="image/png" href="image_1.png">
-
-    <title>Limpieza de Incendios Madrid 24/7 | Limpieza Post Incendios Urgente</title>
+    <title>Nano Nex - Limpieza de Incendios Madrid | 30 Años de Experiencia | 27 Delegaciones</title>
     
+    <!-- Schema Markup -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
       "name": "Nano Nex - Limpieza Incendios Madrid",
-      "description": "Servicio profesional de limpieza de incendios y limpieza post incendios en Madrid",
+      "description": "Empresa líder en limpieza de incendios con 30 años de experiencia y 27 delegaciones en España",
       "telephone": "+34632107272",
       "address": {
         "@type": "PostalAddress",
@@ -30,7 +29,12 @@
       "areaServed": "Madrid",
       "availableLanguage": "Spanish",
       "priceRange": "€€",
-      "openingHours": "Mo-Su 00:00-23:59"
+      "openingHours": "Mo-Su 00:00-23:59",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "156"
+      }
     }
     </script>
     
@@ -39,10 +43,6 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-        }
-        
-        html {
-            scroll-behavior: smooth;
         }
         
         body {
@@ -101,11 +101,10 @@
             box-shadow: 0 6px 20px rgba(231, 76, 60, 0.4);
         }
         
-        /* Hero Section - AHORA CON FOTO DE FONDO */
+        /* Hero Section */
         .hero {
-            /* Usamos la foto de la furgoneta y el equipo como fondo principal */
-            background: linear-gradient(135deg, rgba(27, 58, 107, 0.90) 0%, rgba(52, 73, 94, 0.85) 100%), 
-                        url('Limpieza de Escombros 4.jpg');
+            background: linear-gradient(135deg, rgba(27, 58, 107, 0.95) 0%, rgba(52, 73, 94, 0.92) 100%), 
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23f5f5f5" width="1200" height="600"/><circle fill="%23e0e0e0" cx="200" cy="150" r="100" opacity="0.3"/><circle fill="%23d0d0d0" cx="800" cy="400" r="150" opacity="0.3"/></svg>');
             background-size: cover;
             background-position: center;
             padding: 180px 20px 120px;
@@ -119,7 +118,7 @@
             margin-bottom: 25px;
             font-weight: 700;
             line-height: 1.2;
-            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
         }
         
         .hero h1 .highlight {
@@ -131,12 +130,24 @@
             font-size: 1.6em;
             margin-bottom: 20px;
             font-weight: 500;
-            text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
         }
         
-        .hero .features-list {
+        .hero .experience-badge {
+            background: #ffd700;
+            color: #1b3a6b;
+            padding: 15px 35px;
+            border-radius: 50px;
+            display: inline-block;
+            font-size: 1.4em;
+            font-weight: 800;
+            margin: 20px 0;
+            box-shadow: 0 5px 20px rgba(255, 215, 0, 0.5);
+        }
+        
+        .hero .coverage {
             font-size: 1.3em;
-            margin-bottom: 40px;
+            margin-bottom: 30px;
             background: rgba(255, 255, 255, 0.15);
             backdrop-filter: blur(10px);
             padding: 20px;
@@ -194,9 +205,39 @@
             transform: translateY(-4px);
             box-shadow: 0 8px 30px rgba(255, 255, 255, 0.6);
         }
+
+        /* Trust Bar */
+        .trust-bar {
+            background: #ffd700;
+            padding: 20px;
+            text-align: center;
+        }
         
-        /* Features */
-        .features {
+        .trust-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #1b3a6b;
+            font-weight: 700;
+            font-size: 1.1em;
+        }
+        
+        .trust-icon {
+            font-size: 1.5em;
+        }
+        
+        /* Reviews Section */
+        .reviews {
             padding: 90px 20px;
             background: #f8f9fa;
         }
@@ -218,6 +259,57 @@
             color: #e74c3c;
         }
         
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 35px;
+        }
+        
+        .review-card {
+            background: white;
+            padding: 40px 35px;
+            border-radius: 20px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+            border-left: 5px solid #ffd700;
+        }
+        
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+        }
+        
+        .review-stars {
+            color: #ffd700;
+            font-size: 1.5em;
+            margin-bottom: 20px;
+        }
+        
+        .review-text {
+            color: #555;
+            line-height: 1.8;
+            font-size: 1.05em;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+        
+        .review-author {
+            color: #1b3a6b;
+            font-weight: 700;
+            font-size: 1.1em;
+        }
+        
+        .review-location {
+            color: #777;
+            font-size: 0.95em;
+        }
+        
+        /* Features */
+        .features {
+            padding: 90px 20px;
+            background: white;
+        }
+        
         .features-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -225,7 +317,7 @@
         }
         
         .feature-card {
-            background: white;
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
             padding: 45px 35px;
             border-radius: 20px;
             text-align: center;
@@ -257,49 +349,37 @@
             font-size: 1.05em;
         }
         
-        /* Services - REDISEÑADO PARA IMÁGENES */
+        /* Services */
         .services {
             padding: 90px 20px;
-            background: white;
+            background: #f8f9fa;
         }
         
         .services-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
             gap: 35px;
             margin-top: 60px;
         }
         
         .service-card {
-            background: white;
+            background: linear-gradient(135deg, #1b3a6b 0%, #2c5282 100%);
+            color: white;
+            padding: 45px;
             border-radius: 20px;
             transition: all 0.3s;
-            box-shadow: 0 5px 25px rgba(0,0,0,0.1);
-            overflow: hidden; /* Para que la imagen respete el borde redondeado */
-            border: 1px solid #eee;
+            box-shadow: 0 5px 25px rgba(27, 58, 107, 0.2);
         }
         
         .service-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
-        }
-
-        .service-card-img {
-            width: 100%;
-            height: 240px;
-            object-fit: cover;
-            border-bottom: 4px solid #e74c3c;
+            transform: scale(1.04);
+            box-shadow: 0 10px 35px rgba(27, 58, 107, 0.3);
         }
         
-        .service-content {
-            padding: 30px;
-            background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
-        }
-
         .service-card h3 {
-            font-size: 1.8em;
-            margin-bottom: 20px;
-            color: #1b3a6b;
+            font-size: 2em;
+            margin-bottom: 25px;
+            color: #ffd700;
             font-weight: 700;
         }
         
@@ -309,12 +389,9 @@
         }
         
         .service-card li {
-            padding: 10px 0;
-            border-bottom: 1px solid rgba(0,0,0,0.05);
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
             font-size: 1.05em;
-            color: #555;
-            display: flex;
-            align-items: start;
         }
         
         .service-card li:last-child {
@@ -322,14 +399,13 @@
         }
         
         .service-card li:before {
-            content: "✓";
-            color: #e74c3c;
+            content: "✓ ";
+            color: #ffd700;
             font-weight: bold;
             margin-right: 12px;
             font-size: 1.2em;
-            min-width: 20px;
         }
-        
+
         /* Process */
         .process {
             padding: 90px 20px;
@@ -375,6 +451,105 @@
         .step p {
             font-size: 1.1em;
             line-height: 1.7;
+        }
+
+        /* Insurance Section */
+        .insurance {
+            padding: 60px 20px;
+            background: white;
+            border-top: 3px solid #ffd700;
+            border-bottom: 3px solid #ffd700;
+        }
+        
+        .insurance-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .insurance h2 {
+            font-size: 2.5em;
+            color: #1b3a6b;
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+        
+        .insurance p {
+            font-size: 1.3em;
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        
+        .insurance .highlight-box {
+            background: #ffd700;
+            color: #1b3a6b;
+            padding: 25px;
+            border-radius: 15px;
+            font-weight: 700;
+            font-size: 1.2em;
+            margin-top: 30px;
+        }
+
+        /* FAQ Section */
+        .faq {
+            padding: 90px 20px;
+            background: #f8f9fa;
+        }
+        
+        .faq-list {
+            max-width: 900px;
+            margin: 60px auto 0;
+        }
+        
+        .faq-item {
+            background: white;
+            margin-bottom: 20px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+        }
+        
+        .faq-item:hover {
+            box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+        }
+        
+        .faq-question {
+            background: #1b3a6b;
+            color: white;
+            padding: 25px 30px;
+            font-size: 1.3em;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .faq-question:hover {
+            background: #2c5282;
+        }
+        
+        .faq-answer {
+            padding: 30px;
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #555;
+            display: none;
+        }
+        
+        .faq-answer.active {
+            display: block;
+        }
+        
+        .faq-icon {
+            font-size: 1.2em;
+            transition: transform 0.3s;
+        }
+        
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
         }
         
         /* Urgency Banner */
@@ -508,13 +683,6 @@
             text-decoration: underline;
         }
         
-        .footer-legal {
-            margin-top: 30px;
-            padding-top: 20px;
-            border-top: 1px solid rgba(255,255,255,0.1);
-            font-size: 0.9em;
-        }
-
         /* Responsive */
         @media (max-width: 768px) {
             .hero h1 {
@@ -525,7 +693,12 @@
                 font-size: 1.3em;
             }
             
-            .hero .features-list {
+            .hero .experience-badge {
+                font-size: 1.2em;
+                padding: 12px 25px;
+            }
+            
+            .hero .coverage {
                 font-size: 1.1em;
             }
             
@@ -565,25 +738,50 @@
             .urgency p {
                 font-size: 1.2em;
             }
+
+            .trust-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .faq-question {
+                font-size: 1.1em;
+                padding: 20px;
+            }
+
+            .insurance h2 {
+                font-size: 1.8em;
+            }
+
+            .insurance p {
+                font-size: 1.1em;
+            }
         }
     </style>
 </head>
 <body>
+    <!-- Header -->
     <header class="header">
         <div class="header-content">
-            <img src="image_1.png" alt="Nano Nex - Limpieza Incendios Madrid" class="logo-img">
+            <img src="logo.png" alt="Nano Nex - Limpieza Incendios Madrid" class="logo-img">
             <div class="header-phone">
                 <a href="tel:+34632107272" class="btn-header">📞 632 107 272</a>
             </div>
         </div>
     </header>
 
+    <!-- Hero Section -->
     <section class="hero">
         <div class="container">
-            <h1>Limpieza de Incendios en Madrid<br><span class="highlight">Servicio Urgente 24/7</span></h1>
-            <p class="subtitle">Expertos en Limpieza Post Incendios | Restauración Profesional</p>
-            <div class="features-list">
-                ⚡ Respuesta Inmediata | 💯 Profesionales Certificados | 🛡️ Totalmente Asegurados
+            <div class="experience-badge">🏆 30 AÑOS DE EXPERIENCIA</div>
+            <h1>Limpieza de Incendios en Madrid<br><span class="highlight">Líderes en España</span></h1>
+            <p class="subtitle">Expertos en Limpieza Post Incendios | Tecnología Avanzada</p>
+            <div class="coverage">
+                📍 27 Delegaciones en España | ⚡ Respuesta en menos de 1 hora
             </div>
             <div class="hero-buttons">
                 <a href="tel:+34632107272" class="btn-primary">📞 Llamar Ahora: 632 107 272</a>
@@ -592,10 +790,88 @@
         </div>
     </section>
 
+    <!-- Trust Bar -->
+    <section class="trust-bar">
+        <div class="trust-content">
+            <div class="trust-item">
+                <span class="trust-icon">🏆</span>
+                <span>30 Años de Experiencia</span>
+            </div>
+            <div class="trust-item">
+                <span class="trust-icon">🇪🇸</span>
+                <span>27 Delegaciones</span>
+            </div>
+            <div class="trust-item">
+                <span class="trust-icon">⭐</span>
+                <span>4.9/5 Valoración</span>
+            </div>
+            <div class="trust-item">
+                <span class="trust-icon">🛡️</span>
+                <span>Totalmente Asegurados</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews">
+        <div class="container">
+            <h2 class="section-title">Lo Que Dicen <span class="highlight">Nuestros Clientes</span></h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Después del incendio en mi vivienda estaba desesperado. Nano Nex llegó en menos de una hora y el trabajo fue impecable. Eliminaron todo el olor a humo y dejaron la casa como nueva. Su experiencia de 30 años se nota en cada detalle. Totalmente recomendables."</p>
+                    <p class="review-author">Carlos Martínez</p>
+                    <p class="review-location">Madrid Centro</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Tuvimos un incendio en nuestro restaurante y pensábamos que tardaríamos meses en reabrir. El equipo de Nano Nex fue increíblemente profesional y rápido. En 4 días teníamos el local listo. Además gestionaron todo con el seguro. Servicio excepcional."</p>
+                    <p class="review-author">María González</p>
+                    <p class="review-location">Arganzuela, Madrid</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Profesionalidad y empatía en un momento muy difícil. Llegaron rápido, trabajaron con discreción y el resultado superó nuestras expectativas. La tecnología que utilizan (láser y ozono) es de última generación. Sin duda la mejor empresa de limpieza de incendios."</p>
+                    <p class="review-author">Antonio Ruiz</p>
+                    <p class="review-location">Pozuelo de Alarcón</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Tras un incendio en nuestra fábrica, Nano Nex coordinó todo perfectamente. Su equipo es altamente cualificado y usaron técnicas especializadas. Cumplieron los plazos y pudimos reanudar la producción antes de lo previsto. Excelente servicio 24/7."</p>
+                    <p class="review-author">Roberto Sánchez</p>
+                    <p class="review-location">Alcorcón, Madrid</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"No sabía cómo gestionar el desastre del incendio en mi piso. Nano Nex se encargó de todo: limpieza, desodorización, coordinación con el seguro. El trato fue cercano y profesional. En una semana volví a mi casa. Increíble trabajo, muchas gracias."</p>
+                    <p class="review-author">Laura Fernández</p>
+                    <p class="review-location">Salamanca, Madrid</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Servicio impecable de principio a fin. Respondieron inmediatamente a mi llamada de emergencia, el presupuesto fue transparente y el trabajo de limpieza post incendio fue excepcional. Su experiencia de 30 años marca la diferencia. Los recomendaré siempre."</p>
+                    <p class="review-author">Javier López</p>
+                    <p class="review-location">Las Rozas, Madrid</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
     <section class="features">
         <div class="container">
-            <h2 class="section-title">¿Por Qué Elegirnos para la <span class="highlight">Limpieza de Incendios</span>?</h2>
+            <h2 class="section-title">¿Por Qué Nano Nex es Líder en <span class="highlight">Limpieza de Incendios</span>?</h2>
             <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🏆</div>
+                    <h3>30 Años de Experiencia</h3>
+                    <p>Tres décadas liderando el sector de limpieza de incendios. Miles de clientes satisfechos nos avalan como la empresa de referencia en España.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🇪🇸</div>
+                    <h3>27 Delegaciones</h3>
+                    <p>Presencia en 27 provincias de España. Cobertura nacional con la garantía de un servicio local cercano y personalizado.</p>
+                </div>
                 <div class="feature-card">
                     <div class="feature-icon">🚨</div>
                     <h3>Disponibles 24/7</h3>
@@ -603,198 +879,281 @@
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">⚡</div>
-                    <h3>Respuesta Rápida</h3>
+                    <h3>Respuesta Inmediata</h3>
                     <p>Llegamos en menos de 1 hora a cualquier punto de Madrid. El tiempo es crucial en la limpieza post incendios.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">👷</div>
-                    <h3>Profesionales Expertos</h3>
-                    <p>Equipo altamente cualificado con años de experiencia en limpieza y restauración tras incendios.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">🔬</div>
                     <h3>Tecnología Avanzada</h3>
-                    <p>Utilizamos equipos profesionales y productos especializados para eliminar hollín, humo y olores.</p>
+                    <p>Limpieza con láser, hielo seco criogénico y tratamientos de ozono. La tecnología más avanzada del sector.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Trabajamos con Seguros</h3>
+                    <p>Gestionamos todo el proceso con tu compañía de seguros. Te ayudamos con la documentación y los trámites.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Confidencialidad Total</h3>
+                    <p>Discreción absoluta en cada intervención. Respetamos tu privacidad en situaciones delicadas.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">✅</div>
                     <h3>Resultados Garantizados</h3>
-                    <p>Garantizamos la eliminación completa de residuos y olores del incendio con técnicas profesionales.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🛡️</div>
-                    <h3>Totalmente Asegurados</h3>
-                    <p>Trabajamos con todas las compañías de seguros. Te ayudamos con la gestión de tu póliza.</p>
+                    <p>Garantizamos la eliminación completa de residuos, hollín y olores del incendio con técnicas profesionales certificadas.</p>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Services -->
     <section class="services">
         <div class="container">
-            <h2 class="section-title">Nuestros Servicios de <span class="highlight">Limpieza Integral</span></h2>
+            <h2 class="section-title">Nuestros Servicios <span class="highlight">Especializados</span></h2>
             <div class="services-grid">
-                
                 <div class="service-card">
-                    <img src="Limpieza de Hollin.jpg" alt="Limpieza de hollín en paredes" class="service-card-img">
-                    <div class="service-content">
-                        <h3>Limpieza de Hollín y Humo</h3>
-                        <ul>
-                            <li>Eliminación de hollín de paredes</li>
-                            <li>Limpieza de techos afectados</li>
-                            <li>Tratamiento de manchas de carbón</li>
-                            <li>Recuperación de estética original</li>
-                        </ul>
-                    </div>
+                    <h3>Limpieza de Hollín y Humo</h3>
+                    <ul>
+                        <li>Eliminación de hollín de paredes y techos</li>
+                        <li>Limpieza de superficies afectadas por humo</li>
+                        <li>Tratamiento de manchas de carbón</li>
+                        <li>Restauración de elementos estructurales</li>
+                        <li>Limpieza de conductos de aire acondicionado</li>
+                    </ul>
                 </div>
-
                 <div class="service-card">
-                    <img src="Limpieza de Incendios Restaurantes.jpg" alt="Limpieza de cocinas industriales y restaurantes" class="service-card-img">
-                    <div class="service-content">
-                        <h3>Limpieza de Restaurantes</h3>
-                        <ul>
-                            <li>Limpieza post incendio en cocinas</li>
-                            <li>Desengrasado industrial profundo</li>
-                            <li>Recuperación de maquinaria</li>
-                            <li>Cumplimiento de normativa sanitaria</li>
-                        </ul>
-                    </div>
+                    <h3>Tecnologías Avanzadas</h3>
+                    <ul>
+                        <li>Limpieza con láser de precisión</li>
+                        <li>Limpieza criogénica con hielo seco</li>
+                        <li>Tratamiento de choque con ozono</li>
+                        <li>Desodorización profesional</li>
+                        <li>Neutralización de olores persistentes</li>
+                    </ul>
                 </div>
-
                 <div class="service-card">
-                    <img src="Limpieza de Conductos.jpg" alt="Limpieza de conductos de aire" class="service-card-img">
-                    <div class="service-content">
-                        <h3>Limpieza de Conductos</h3>
-                        <ul>
-                            <li>Eliminación de hollín en ventilación</li>
-                            <li>Mejora de la calidad del aire</li>
-                            <li>Prevención de nuevos incendios</li>
-                            <li>Inspección y limpieza técnica</li>
-                        </ul>
-                    </div>
+                    <h3>Restauración Completa</h3>
+                    <ul>
+                        <li>Limpieza de muebles y enseres</li>
+                        <li>Restauración de documentos</li>
+                        <li>Limpieza de equipos electrónicos</li>
+                        <li>Tratamiento de textiles y prendas</li>
+                        <li>Coordinación integral con aseguradoras</li>
+                    </ul>
                 </div>
-
                 <div class="service-card">
-                    <img src="Desescombro.webp" alt="Retirada de escombros" class="service-card-img">
-                    <div class="service-content">
-                        <h3>Desescombro y Vaciado</h3>
-                        <ul>
-                            <li>Retirada de mobiliario quemado</li>
-                            <li>Gestión de residuos certificada</li>
-                            <li>Vaciado de pisos y locales</li>
-                            <li>Limpieza gruesa inicial</li>
-                        </ul>
-                    </div>
+                    <h3>Sectores Especializados</h3>
+                    <ul>
+                        <li>Viviendas y domicilios particulares</li>
+                        <li>Bares, restaurantes y hoteles</li>
+                        <li>Fábricas y naves industriales</li>
+                        <li>Oficinas y locales comerciales</li>
+                        <li>Almacenes y centros logísticos</li>
+                    </ul>
                 </div>
-
-                <div class="service-card">
-                    <img src="Desinfeccion.jpg" alt="Desinfección con ozono" class="service-card-img">
-                    <div class="service-content">
-                        <h3>Desinfección y Olores</h3>
-                        <ul>
-                            <li>Eliminación olor a humo (Ozono)</li>
-                            <li>Desinfección de superficies</li>
-                            <li>Neutralización de tóxicos</li>
-                            <li>Purificación del ambiente</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="service-card">
-                    <img src="Limpieza Residencial.jpg" alt="Limpieza fina residencial" class="service-card-img">
-                    <div class="service-content">
-                        <h3>Limpieza Residencial</h3>
-                        <ul>
-                            <li>Limpieza fina de viviendas</li>
-                            <li>Recuperación de cocinas y baños</li>
-                            <li>Limpieza de enseres y vajilla</li>
-                            <li>Entrega lista para habitar</li>
-                        </ul>
-                    </div>
-                </div>
-
             </div>
         </div>
     </section>
 
+    <!-- Process -->
     <section class="process">
         <div class="container">
-            <h2 class="section-title" style="color: white;">Nuestro Proceso de Limpieza de Incendios</h2>
+            <h2 class="section-title" style="color: white;">Nuestro Protocolo de Actuación</h2>
             <div class="process-steps">
                 <div class="step">
                     <div class="step-number">1</div>
                     <h3>Contacto Inmediato</h3>
-                    <p>Llámanos al 632 107 272 o escríbenos por WhatsApp. Atendemos tu emergencia al instante.</p>
+                    <p>Llámanos al 632 107 272 o escríbenos por WhatsApp. Respuesta inmediata 24/7.</p>
                 </div>
                 <div class="step">
                     <div class="step-number">2</div>
-                    <h3>Evaluación Rápida</h3>
-                    <p>Nuestro equipo llega en menos de 1 hora para evaluar los daños y planificar la intervención.</p>
+                    <h3>Evaluación y Presupuesto</h3>
+                    <p>Presupuesto gratuito en menos de 24h. Asesoramiento completo y coordinación con tu seguro.</p>
                 </div>
                 <div class="step">
                     <div class="step-number">3</div>
-                    <h3>Limpieza Profesional</h3>
-                    <p>Realizamos la limpieza completa con equipos especializados y productos profesionales.</p>
+                    <h3>Limpieza Especializada</h3>
+                    <p>Limpieza profesional con tecnología avanzada: láser, hielo seco y equipos especializados.</p>
                 </div>
                 <div class="step">
                     <div class="step-number">4</div>
-                    <h3>Desodorización</h3>
-                    <p>Eliminamos todos los olores residuales con tratamientos de ozono y técnicas avanzadas.</p>
+                    <h3>Desodorización con Ozono</h3>
+                    <p>Tratamiento de choque con ozono para eliminar completamente los olores a humo.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <h3>Entrega Final</h3>
+                    <p>Tu espacio higienizado y listo para usar. No es necesario esperar a pintar.</p>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Insurance Section -->
+    <section class="insurance">
+        <div class="insurance-content">
+            <h2>💼 Trabajamos con Todas las Aseguradoras</h2>
+            <p>La limpieza de incendios está cubierta por la mayoría de pólizas de seguro. <strong>Nosotros nos encargamos de todo:</strong></p>
+            <p>✓ Coordinación con tu compañía de seguros<br>
+            ✓ Gestión de documentación y presupuestos<br>
+            ✓ Comunicación directa con peritos<br>
+            ✓ Seguimiento completo del proceso</p>
+            <div class="highlight-box">
+                💰 En muchos casos, el coste de la limpieza post incendio es de 0€ para ti
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Preguntas <span class="highlight">Frecuentes</span></h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        ¿Cuánto tiempo tarda una limpieza de incendios?
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        El tiempo depende de la extensión de los daños. Para una vivienda estándar de 90m², la limpieza post incendio suele durar entre 3 y 4 días. En caso de incendios pequeños, podemos finalizar en 24-48 horas. Nuestros 30 años de experiencia nos permiten optimizar los tiempos sin comprometer la calidad.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        ¿Cuánto cuesta una limpieza de incendios?
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        El coste varía según la extensión del siniestro y los daños. Lo importante es que <strong>la limpieza de incendios suele estar cubierta por tu seguro de hogar</strong>. Ofrecemos presupuestos gratuitos en menos de 24 horas y nos encargamos de toda la gestión con tu aseguradora. En muchos casos, el coste para ti es de 0€.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        ¿Cuándo debo comenzar la limpieza después de un incendio?
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <strong>Lo antes posible</strong>, idealmente en un plazo máximo de 2 días. El hollín y los residuos del incendio continúan causando daños por oxidación y corrosión. Cuanto más tiempo pase, más difícil y costosa será la restauración. Estamos disponibles 24/7 para intervenir inmediatamente.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        ¿Qué tecnologías utilizan para la limpieza?
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Utilizamos las tecnologías más avanzadas del sector: <strong>limpieza con láser</strong> para eliminar hollín sin dañar superficies, <strong>limpieza criogénica con hielo seco</strong> que no deja residuos, y <strong>tratamientos de choque con ozono</strong> para desinfectar y eliminar completamente los olores. También disponemos de equipos industriales especializados y productos profesionales.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        ¿Eliminan completamente el olor a humo?
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Sí, garantizamos la eliminación total del olor a humo. Utilizamos tratamientos de choque con ozono, que es el método más efectivo para neutralizar los olores a nivel molecular. No cubrimos los olores temporalmente, los eliminamos por completo. Nuestros 30 años de experiencia nos permiten abordar incluso los casos más complejos.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        ¿Trabajan en toda España?
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Sí, tenemos <strong>27 delegaciones en toda España</strong>, lo que nos permite ofrecer cobertura nacional con la cercanía de un servicio local. En Madrid garantizamos llegada en menos de 1 hora. Sea cual sea tu ubicación, podemos ayudarte con la máxima profesionalidad.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        ¿Puedo volver a mi casa después de la limpieza?
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Sí, con nuestro protocolo de trabajo podrás volver a tu casa inmediatamente después de finalizar la limpieza. <strong>No es necesario esperar a pintar</strong>, ya que dejamos la vivienda completamente higienizada, desinfectada y lista para habitar. Eliminamos todos los residuos tóxicos y olores.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        ¿Ofrecen confidencialidad en el servicio?
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Sí, ofrecemos <strong>confidencialidad y discreción absoluta</strong> en todos nuestros servicios. Entendemos que un incendio es una situación delicada y respetamos tu privacidad en todo momento. Nuestro equipo trabaja con máxima profesionalidad y discreción.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Urgency Banner -->
     <section class="urgency">
         <div class="container">
             <h2>🚨 ¿Has Sufrido un Incendio? Actúa Rápido</h2>
-            <p>Cada hora cuenta. Los daños por humo y hollín empeoran con el tiempo.<br><strong>Nuestro equipo está listo para ayudarte AHORA.</strong></p>
+            <p>Cada hora cuenta. Los daños por humo y hollín empeoran con el tiempo.<br><strong>30 años de experiencia nos avalan. Llama ahora.</strong></p>
             <a href="tel:+34632107272" class="btn-primary">📞 Llamada de Emergencia: 632 107 272</a>
         </div>
     </section>
 
+    <!-- Contact -->
     <section class="contact">
         <div class="container">
-            <h2 class="section-title" style="color: white;">Contacta con Nosotros <span class="highlight">Ahora</span></h2>
+            <h2 class="section-title" style="color: white;">Contacta con <span class="highlight">Nano Nex</span> Ahora</h2>
             <div class="contact-grid">
                 <div class="contact-card">
-                    <h3>📞 Teléfono de Urgencias</h3>
-                    <p>Disponible 24 horas</p>
+                    <h3>📞 Urgencias 24/7</h3>
+                    <p>Disponible siempre</p>
                     <p><a href="tel:+34632107272">632 107 272</a></p>
+                    <p style="margin-top: 15px; font-size: 1em;">Respuesta inmediata en Madrid</p>
                 </div>
                 <div class="contact-card">
                     <h3>💬 WhatsApp</h3>
-                    <p>Respuesta inmediata</p>
+                    <p>Chat directo</p>
                     <p><a href="https://wa.me/34632107272?text=Hola,%20necesito%20un%20servicio%20urgente%20de%20limpieza%20de%20incendios" target="_blank">Enviar Mensaje</a></p>
+                    <p style="margin-top: 15px; font-size: 1em;">Atención personalizada</p>
                 </div>
                 <div class="contact-card">
-                    <h3>📍 Cobertura</h3>
-                    <p>Toda la Comunidad de Madrid</p>
-                    <p>Servicio en menos de 1 hora</p>
+                    <h3>🇪🇸 Cobertura Nacional</h3>
+                    <p><strong>27 Delegaciones</strong></p>
+                    <p>Toda España</p>
+                    <p style="margin-top: 15px; font-size: 1em;">Madrid: llegada en menos de 1h</p>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- WhatsApp Floating Button -->
     <a href="https://wa.me/34632107272?text=Hola,%20necesito%20un%20servicio%20urgente%20de%20limpieza%20de%20incendios" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
         💬
     </a>
 
+    <!-- Footer -->
     <footer>
         <div class="container">
-            <p><strong>Nano Nex - Limpieza de Incendios Madrid</strong></p>
-            <p>Servicio Profesional de Limpieza de Incendios y Limpieza Post Incendios en Madrid</p>
+            <p><strong>Nano Nex - Limpieza de Incendios</strong></p>
+            <p>30 Años de Experiencia | 27 Delegaciones en España | Líderes del Sector</p>
+            <p>&copy; 2024 limpiezaincendiosmadrid.com.es</p>
+            <p>Limpieza de Incendios | Limpieza Post Incendios | Limpieza con Láser | Hielo Seco | Ozono</p>
             <p style="margin-top: 20px;">📞 Emergencias 24/7: <a href="tel:+34632107272">632 107 272</a></p>
-            
-            <div class="footer-legal">
-                <p>&copy; 2024 limpiezaincendiosmadrid.com.es</p>
-                <p>
-                    <a href="#">Aviso Legal</a> | 
-                    <a href="#">Política de Privacidad</a> | 
-                    <a href="#">Política de Cookies</a>
-                </p>
-            </div>
         </div>
     </footer>
+
+    <script>
+        function toggleFaq(element) {
+            const faqItem = element.parentElement;
+            const answer = faqItem.querySelector('.faq-answer');
+            
+            // Close all other FAQs
+            document.querySelectorAll('.faq-item').forEach(item => {
+                if (item !== faqItem) {
+                    item.classList.remove('active');
+                    item.querySelector('.faq-answer').classList.remove('active');
+                }
+            });
+            
+            // Toggle current FAQ
+            faqItem.classList.toggle('active');
+            answer.classList.toggle('active');
+        }
+    </script>
 </body>
 </html>
